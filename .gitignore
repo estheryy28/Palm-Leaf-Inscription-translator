@@ -1,0 +1,26 @@
+# Virtual Environments
+.venv/
+venv/
+venv311/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Frontend build & dependencies
+Frontend/node_modules/
+Frontend/.next/
+Frontend/out/
+node_modules/
+
+# Local uploads and DB
+uploads/
+*.db
+database/*.db
+
+# Sensitive credentials (CRITICAL SECURITY)
+.env
+premium-nuance-496611-f8-a2b5952e3493.json
